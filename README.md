@@ -53,7 +53,11 @@ environment.
 
 ## Limits
 
-- Only `www.openhatos.org` is served. The bare `openhatos.org` has no record
-  yet and does not redirect to `www`.
+- The site is served only on `www.openhatos.org`. The bare `openhatos.org`
+  sends a permanent (301) redirect to `https://www.openhatos.org`, keeping
+  the path and query string. That redirect is set in the Cloudflare zone, not
+  in this repository: a proxied placeholder `AAAA 100::` record for the apex,
+  plus a Single Redirect rule ("Redirect openhatos.org to
+  www.openhatos.org"). It is planned to move into the `infra` repository.
 - The page has no analytics, cookies or external fonts.
 - The repository has no licence file yet.
