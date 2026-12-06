@@ -7,7 +7,8 @@ The website for [HATOS](https://github.com/openhatos), served at
 
 **Status:** a "coming soon" placeholder page with the HATOS hat logo and a
 404 page. The plan for the full site (docs from the OS repository, a blog
-drawn from the engineering worklog, downloads) is in
+drawn from the archived engineering worklog and newer docs, commits, PRs and
+issues, downloads) is in
 [proposal 0001](https://github.com/openhatos/.github/blob/main/proposals/0001-org-structure.md).
 
 ## How it works
