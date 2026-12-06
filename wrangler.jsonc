@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static-assets-only Worker: no script, Cloudflare serves dist/ directly.
+  "name": "openhatos-website",
+  "account_id": "6d837580a4d0641139ecada9e74076b8",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  // Wrangler creates the DNS record and certificate for this custom domain.
+  "routes": [
+    { "pattern": "www.openhatos.org", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}

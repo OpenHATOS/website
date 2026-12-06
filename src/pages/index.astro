@@ -1,0 +1,72 @@
+---
+import Base from "../layouts/Base.astro";
+---
+
+<Base
+  title="HATOS: coming soon"
+  description="HATOS is a Raspberry Pi 3 B operating system written in Rust, from the bare-metal kernel to the GUI. The website is coming soon."
+>
+  <main>
+    <img
+      class="hat"
+      src="/hat.svg"
+      width="288"
+      height="288"
+      alt="The HATOS logo: a baseball cap with a terminal prompt"
+    />
+    <h1>HATOS</h1>
+    <p class="soon">Coming soon</p>
+    <p class="what">
+      A Raspberry Pi 3 B operating system written in Rust, from the bare-metal
+      kernel to the GUI.
+    </p>
+    <p class="links">
+      <a href="https://github.com/openhatos">Follow the project on GitHub</a>
+    </p>
+  </main>
+</Base>
+
+<style>
+  main {
+    place-self: center;
+    text-align: center;
+    padding: 48px 20px;
+    max-width: 40rem;
+  }
+  .hat {
+    width: clamp(160px, 40vw, 288px);
+    height: auto;
+    /* The logo's viewBox leaves empty space below the cap. */
+    margin-bottom: clamp(-48px, -6vw, -24px);
+    filter: drop-shadow(0 18px 30px rgb(0 0 0 / 0.35));
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .hat {
+      animation: bob 5s ease-in-out infinite;
+    }
+    @keyframes bob {
+      50% {
+        transform: translateY(-8px) rotate(-2deg);
+      }
+    }
+  }
+  h1 {
+    margin: 12px 0 0;
+    font-size: clamp(40px, 8vw, 64px);
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+  }
+  .soon {
+    margin: 4px 0 20px;
+    font-size: 22px;
+    color: var(--coral);
+  }
+  .what {
+    margin: 0 auto;
+    color: var(--mute);
+    max-width: 32rem;
+  }
+  .links {
+    margin-top: 28px;
+  }
+</style>
